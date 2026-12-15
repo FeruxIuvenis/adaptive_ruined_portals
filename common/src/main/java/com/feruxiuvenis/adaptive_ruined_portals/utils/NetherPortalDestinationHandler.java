@@ -6,6 +6,7 @@ import net.minecraft.core.QuartPos;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.BiomeResolver;
+import net.minecraft.world.level.biome.NoiseBiomeResolver;
 import net.minecraft.world.level.biome.BiomeSource;
 import net.minecraft.world.level.biome.Climate;
 import org.slf4j.Logger;
@@ -60,7 +61,7 @@ public final class NetherPortalDestinationHandler {
         int centerQuartY = QuartPos.fromBlock(netherPos.getY());
         int centerQuartZ = QuartPos.fromBlock(netherPos.getZ());
 
-        BiomeResolver resolver = netherBiomeSource.createResolver(netherSampler);
+        NoiseBiomeResolver resolver = netherBiomeSource.createResolver(netherSampler);
 
         Map<Holder<Biome>, Integer> counts = new HashMap<>();
 
